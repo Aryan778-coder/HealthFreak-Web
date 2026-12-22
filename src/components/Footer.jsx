@@ -65,19 +65,24 @@ export const Footer = () => {
           {/* App / Download */}
           <div className="md:col-span-4 space-y-4">
             <h4 className="font-mono text-xs font-bold text-white uppercase tracking-widest">
-              Download HealthFreak
+              Coming Soon
             </h4>
             <p className="text-xs text-[#B9BAC4] leading-relaxed">
-              Get the official HealthFreak Android application and experience all-in-one AI nutrition, water tracking, and live voice coaching.
+              The official HealthFreak Android application is launching soon—bringing all-in-one AI nutrition, water tracking, and live voice coaching.
             </p>
             <a
               href={siteConfig.playStoreUrl}
               target="_blank"
               rel="noopener noreferrer"
+              onClick={(e) => {
+                if (siteConfig.playStoreUrl.includes("INSERT_OFFICIAL")) {
+                  e.preventDefault();
+                }
+              }}
               className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white/10 border border-white/15 hover:border-[#D5F45B] text-xs font-bold text-white hover:text-[#D5F45B] transition-all shadow-md group"
             >
               <Smartphone className="w-4 h-4 text-[#D5F45B] group-hover:scale-110 transition-transform" />
-              <span>Google Play Listing</span>
+              <span>Available Soon on Google Play</span>
               <ArrowUpRight className="w-3.5 h-3.5 opacity-60 group-hover:opacity-100 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
             </a>
           </div>

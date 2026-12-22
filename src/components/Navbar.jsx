@@ -105,13 +105,11 @@ export const Navbar = () => {
               <motion.a
                 whileHover={{ scale: 1.03 }}
                 whileTap={{ scale: 0.97 }}
-                href={siteConfig.playStoreUrl}
-                target="_blank"
-                rel="noopener noreferrer"
+                href="#download"
                 className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-xs sm:text-sm font-extrabold text-[#171719] bg-[#D5F45B] hover:bg-[#c9ea4e] shadow-[0_0_25px_rgba(213,244,91,0.45)] hover:shadow-[0_0_35px_rgba(213,244,91,0.7)] transition-all duration-300"
               >
                 <Smartphone className="w-4 h-4 text-[#171719]" />
-                <span>Get App</span>
+                <span>Coming Soon</span>
                 <ArrowUpRight className="w-3.5 h-3.5 opacity-80" />
               </motion.a>
             </Magnet>
@@ -152,14 +150,12 @@ export const Navbar = () => {
                 ))}
                 <div className="pt-3 border-t border-white/10 mt-2">
                   <a
-                    href={siteConfig.playStoreUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
+                    href="#download"
                     onClick={() => setMobileMenuOpen(false)}
                     className="w-full flex items-center justify-center gap-2 px-4 py-3.5 rounded-2xl text-sm font-extrabold text-[#171719] bg-[#D5F45B] shadow-[0_0_20px_rgba(213,244,91,0.5)]"
                   >
                     <Smartphone className="w-4 h-4" />
-                    <span>Download on Google Play</span>
+                    <span>Coming Soon</span>
                     <ArrowUpRight className="w-4 h-4" />
                   </a>
                 </div>

@@ -45,7 +45,7 @@ export const DownloadSection = () => {
 
           {/* Subtext */}
           <p className="max-w-xl mx-auto text-base sm:text-lg text-[#B9BAC4] leading-relaxed mb-10">
-            Download <strong>HealthFreak</strong> on Google Play today. Step into a unified health world uniting AI multimodal vision, dynamic hydration, and real-time voice coaching.
+            <strong>HealthFreak</strong> is launching soon on Google Play. Step into a unified health world uniting AI multimodal vision, dynamic hydration, and real-time voice coaching.
           </p>
 
           {/* Action Area: High-Voltage Download CTA with Magnet */}
@@ -55,6 +55,11 @@ export const DownloadSection = () => {
                 href={siteConfig.playStoreUrl}
                 target="_blank"
                 rel="noopener noreferrer"
+                onClick={(e) => {
+                  if (siteConfig.playStoreUrl.includes("INSERT_OFFICIAL")) {
+                    e.preventDefault();
+                  }
+                }}
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-3.5 px-10 py-5 rounded-2xl text-base font-extrabold text-[#171719] bg-[#D5F45B] hover:bg-[#cbf04a] shadow-[0_0_35px_rgba(213,244,91,0.5)] hover:shadow-[0_0_55px_rgba(213,244,91,0.75)] transition-all duration-300 transform hover:-translate-y-1 active:translate-y-0"
               >
                 <svg className="w-6 h-6 fill-current" viewBox="0 0 24 24" aria-hidden="true">
@@ -62,7 +67,7 @@ export const DownloadSection = () => {
                 </svg>
                 <div className="text-left">
                   <span className="block text-[10px] font-mono font-bold uppercase tracking-wider text-[#171719]/70">
-                    AVAILABLE NOW ON
+                    AVAILABLE SOON ON
                   </span>
                   <span className="text-base font-extrabold text-[#171719]">Google Play</span>
                 </div>

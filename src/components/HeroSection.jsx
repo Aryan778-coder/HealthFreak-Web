@@ -1,5 +1,4 @@
 import { useRef, useState } from "react";
-import { siteConfig } from "@/config/site";
 import Magnet from "@/components/Magnet";
 import ShinyText from "@/components/ShinyText";
 import RefinedBackgroundAtmosphere from "@/components/RefinedBackgroundAtmosphere";
@@ -131,14 +130,12 @@ export const HeroSection = () => {
             >
               <Magnet padding={40} disabled={false}>
                 <a
-                  href={siteConfig.playStoreUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  href="#download"
                   data-cursor="pointer"
-                  data-cursor-text="GET APP"
+                  data-cursor-text="COMING SOON"
                   className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 rounded-2xl text-sm font-extrabold text-[#171719] bg-[#D5F45B] hover:bg-[#cbf04a] shadow-[0_0_30px_rgba(213,244,91,0.5)] hover:shadow-[0_0_45px_rgba(213,244,91,0.7)] transition-all duration-300 transform hover:-translate-y-1 active:translate-y-0"
                 >
-                  <span>Download HealthFreak</span>
+                  <span>Coming Soon</span>
                   <ArrowRight className="w-4 h-4 text-[#171719]" />
                 </a>
               </Magnet>
